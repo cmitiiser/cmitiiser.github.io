@@ -3,6 +3,10 @@
     "semester": "VARSHA 2026",
     "events": [
       {
+        "date": "November 10",
+        "text": "CMIT Tangent Tuesdays 3.0: A Talk by Nabanshu Gogoi about A Dive Into Inverse Problems: Seeing Through"
+      },
+      {
         "date": "November 03",
         "text": "CMIT Tangent Tuesdays 3.0: A talk by Dhairya Sood on The Riemann Mapping Theorem and Related Results"
       },
